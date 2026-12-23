@@ -1,15 +1,53 @@
-# Hi, Aritra here!
+# Aritra Sanyal
 
-Hi, I'm Aritra Sanyal, a B.Tech final year student passionate about mobile development. I build Flutter apps and explore ML/AI in my free time. Currently focused on full-stack development with DartFrog and Supabase.
+**Flutter & Full-Stack Dart Developer · B.Tech Final Year · Jaipur, Rajasthan**
 
-**Currently:** Flutter Developer, B.Tech Final Year
+Building cross-platform mobile apps with **Flutter**, backends with **DartFrog** and **Supabase**, and exploring **ML/AI** alongside systems programming in **Rust**.
 
-**Focus Areas:** Cross Platform Mobile App Development, ML/AI
+[![Portfolio](https://img.shields.io/badge/Portfolio-aritrasanyalportfolio.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://aritrasanyalportfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aritra_Sanyal-0A66C2?style=flat-square)](https://www.linkedin.com/in/aritra-sanyal-08263b214/)
+[![Email](https://img.shields.io/badge/Email-aritra.sanyal.official@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aritra.sanyal.official@gmail.com)
 
-- 🌱 Currently learning **Flutter Rendering Pipeline · Rust**
-- 💬 Ask me about **Flutter, Dart, Firebase, DartFrog**
 ---
-### What I did this week!
+
+## Overview
+
+- **Core Focus:** Cross-platform mobile engineering (Flutter/Dart) and end-to-end backend integration (DartFrog, Supabase, Firebase).
+- **Currently Learning:** Flutter Rendering Pipeline and Rust (networking primitives and terminal UIs).
+- **Side Interests:** Applied ML/AI tooling (PyTorch, Hugging Face, LLM APIs) and reproducible developer environments.
+
+---
+
+## Featured Engineering Projects
+
+| Project | What It Solves / Key Technical Work | Stack |
+| :--- | :--- | :--- |
+| **[mesure_app](https://github.com/AritraSanyal/mesure_app)** | Accessible vitals monitoring for individuals with cognitive impairment using smartphone camera photoplethysmography (PPG) to estimate heart rate, blood pressure, and SpO2. | Flutter, Dart |
+| **[adb-bridge](https://github.com/AritraSanyal/adb-bridge)** | Experimental VPN and USB tethering engine built from scratch in Rust: creates a TUN interface, intercepts raw OS IP packets, and forwards them to Android via ADB. | Rust, TUN, ADB |
+| **[imgtxtgen (AdGen)](https://github.com/AritraSanyal/imgtxtgen)** | Cross-platform ad creation app integrating the Claude API to generate ad copy, hashtags, and image prompts from structured user inputs. | Flutter, Dart, Claude API |
+| **[rusty_todo](https://github.com/AritraSanyal/rusty_todo)** | Lightweight, keyboard-first terminal task manager built with Ratatui. | Rust, Ratatui |
+| **[sync_my_list](https://github.com/AritraSanyal/sync_my_list)** | Shared todo-list app designed for roommates, paired with an in-progress Rust implementation ([syncMyList](https://github.com/AritraSanyal/syncMyList)). | Flutter, Dart, Rust |
+| **[portfolio](https://github.com/AritraSanyal/portfolio)** | Personal developer portfolio shipped live at [aritrasanyalportfolio.vercel.app](https://aritrasanyalportfolio.vercel.app/). | Flutter / Dart, Vercel |
+| **[dotfiles](https://github.com/AritraSanyal/dotfiles)** | Reproducible macOS dev setup managed via GNU Stow (Neovim, zsh, Ghostty, Sketchybar, Starship, AeroSpace). | Lua, Shell, GNU Stow |
+
+<sub>Additional explorations include <a href="https://github.com/AritraSanyal/UTCE-Bridge">UTCE-Bridge</a> (Rust TUI), <a href="https://github.com/AritraSanyal/flinterest">flinterest</a> (Flutter UI clone), <a href="https://github.com/AritraSanyal/Minimal_Weather_App">Minimal_Weather_App</a>, and Move smart-contract experiments (<a href="https://github.com/AritraSanyal/to_do_aptos">to_do_aptos</a>, <a href="https://github.com/AritraSanyal/tokenSwap">tokenSwap</a>).</sub>
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) |
+| **Mobile & UI** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Ratatui](https://img.shields.io/badge/Ratatui-000000?style=flat-square&logo=rust&logoColor=white) |
+| **Backend & Data** | ![Dart Frog](https://img.shields.io/badge/Dart_Frog-0175C2?style=flat-square&logo=dart&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **ML / AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| **Tooling** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white) ![Shell](https://img.shields.io/badge/Bash%20%2F%20Zsh-121011?style=flat-square&logo=gnubash&logoColor=white) ![GNU Stow](https://img.shields.io/badge/GNU_Stow-334155?style=flat-square) |
+
+---
+
+## Coding Activity
+
 <!--START_SECTION:waka-->
 
 ```txt
@@ -21,36 +59,25 @@ TOML        43 mins               █▓░░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
----
-<h3 align="left">Connect with me:</h3>
+
 <p align="left">
-<a href="https://github.com/AritraSanyal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="AritraSanyal" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/aritra-sanyal-08263b214/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aritra-sanyal-08263b214" height="30" width="40" /></a>
-<a href="mailto:aritra.sanyal.official@gmail.com" target="blank"><img align="center" src="https://img.icons8.com/color/48/gmail-new.png" alt="gmail" height="30" width="40" /></a>
+  <img src="https://wakatime.com/share/@AritraSanyal/f22aaa4e-d24d-4e26-80ab-67fdd9798dbe.svg" alt="WakaTime coding activity heatmap" width="88%" />
 </p>
----
-<h3 align="left">Languages & Tools:</h3>
+
 <p align="left">
-<a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/></a>
-<a href="https://dart.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="dart" width="40" height="40"/></a>
-<a href="https://firebase.google.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" alt="firebase" width="40" height="40"/></a>
-<a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" width="40" height="40"/></a>
-<a href="https://developer.apple.com/swift" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-<a href="https://kotlinlang.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/></a>
-<a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
-<a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/></a>
-<a href="https://developer.android.com/studio" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40"/></a>
-<a href="https://www.postman.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="postman" width="40" height="40"/></a>
-<a href="https://pytorch.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/></a>
-<a href="https://huggingface.co" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="huggingface" width="40" height="40"/></a>
-<a href="https://www.mongodb.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/></a>
-<a href="https://www.sqlite.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/></a>
-<a href="https://www.figma.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/></a>
-<a href="https://code.visualstudio.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
-<a href="https://neovim.io" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" alt="neovim" width="40" height="40"/></a>
+  <img src="https://wakatime.com/share/@AritraSanyal/9300e41b-2d6f-41ae-b000-a7b90609297e.svg" alt="WakaTime all-time languages chart" width="65%" />
 </p>
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AritraSanyal&theme=github-dark-blue&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=AritraSanyal&theme=default&hide_border=true" />
+    <img src="https://streak-stats.demolab.com/?user=AritraSanyal&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Stats" />
+  </picture>
+</p>
+
 ---
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AritraSanyal&" alt="AritraSanyal" /></p>
+
+## Connect
+
+Interested in **Flutter**, **DartFrog/Supabase**, or **Rust** collaborations and roles. Reach out via [Email](mailto:aritra.sanyal.official@gmail.com), [LinkedIn](https://www.linkedin.com/in/aritra-sanyal-08263b214/), or visit my [portfolio](https://aritrasanyalportfolio.vercel.app/).
