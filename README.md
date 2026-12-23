@@ -1,15 +1,62 @@
-# Hi, Aritra here!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" alt="Aritra Sanyal — Flutter, DartFrog, Supabase, and Rust" width="100%" />
+</picture>
 
-Hi, I'm Aritra Sanyal, a B.Tech final year student passionate about mobile development. I build Flutter apps and explore ML/AI in my free time. Currently focused on full-stack development with DartFrog and Supabase.
+<br />
 
-**Currently:** Flutter Developer, B.Tech Final Year
+### `01` / About
 
-**Focus Areas:** Cross Platform Mobile App Development, ML/AI
+I build cross-platform mobile apps with **Flutter**, full-stack APIs with **DartFrog** and **Supabase**, and experiment with **ML/AI** and **Rust** in my spare time. Right now I'm going deeper on the **Flutter Rendering Pipeline** and low-level systems work.
 
-- 🌱 Currently learning **Flutter Rendering Pipeline · Rust**
-- 💬 Ask me about **Flutter, Dart, Firebase, DartFrog**
 ---
-### What I did this week!
+
+### `02` / Selected Work
+
+1. **[mesure_app](https://github.com/AritraSanyal/mesure_app)** — `Flutter` · `Dart`  
+   Camera-based PPG vitals monitor estimating heart rate, blood pressure, and SpO2, designed for individuals with cognitive impairment.
+
+2. **[adb-bridge](https://github.com/AritraSanyal/adb-bridge)** — `Rust` · `TUN` · `ADB`  
+   Experimental VPN and USB tethering engine intercepting raw OS IP packets and forwarding them to Android over ADB.
+
+3. **[imgtxtgen (AdGen)](https://github.com/AritraSanyal/imgtxtgen)** — `Flutter` · `Claude API`  
+   Cross-platform app turning user inputs into ad copy, hashtags, and image prompts.
+
+4. **[rusty_todo](https://github.com/AritraSanyal/rusty_todo)** — `Rust` · `Ratatui`  
+   Minimal, keyboard-first terminal task manager.
+
+5. **[sync_my_list](https://github.com/AritraSanyal/sync_my_list)** — `Flutter` · `Rust`  
+   Shared roommate todo lists, paired with a companion rewrite in [`syncMyList`](https://github.com/AritraSanyal/syncMyList).
+
+6. **[dotfiles](https://github.com/AritraSanyal/dotfiles)** — `Lua` · `Shell` · `GNU Stow`  
+   Reproducible macOS environment: Neovim, zsh, Ghostty, Sketchybar, Starship, and AeroSpace.
+
+---
+
+### `03` / Toolkit
+
+| Mobile & UI | Backend & AI | Systems & Environment |
+| :--- | :--- | :--- |
+| Flutter · Dart | DartFrog · Supabase | Rust · Ratatui · C |
+| Firebase · Android | SQLite · MongoDB | Neovim · Lua · Shell |
+| Kotlin · Java · Swift | Python · PyTorch · Hugging Face | Git · GNU Stow · Ghostty |
+
+---
+
+### `04` / Activity
+
+<p align="left">
+  <img src="https://wakatime.com/share/@AritraSanyal/f22aaa4e-d24d-4e26-80ab-67fdd9798dbe.svg" alt="WakaTime coding activity heatmap" width="90%" />
+</p>
+
+<p align="left">
+  <img src="https://wakatime.com/share/@AritraSanyal/9300e41b-2d6f-41ae-b000-a7b90609297e.svg" alt="WakaTime all-time languages chart" width="66%" />
+</p>
+
+<details>
+<summary><strong>Weekly WakaTime text report &amp; streak</strong></summary>
+
 <!--START_SECTION:waka-->
 
 ```txt
@@ -21,36 +68,17 @@ TOML        43 mins               █▓░░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AritraSanyal&theme=github-dark-blue&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=AritraSanyal&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=AritraSanyal&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Stats" />
+</picture>
+
+</details>
+
 ---
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/AritraSanyal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="AritraSanyal" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/aritra-sanyal-08263b214/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aritra-sanyal-08263b214" height="30" width="40" /></a>
-<a href="mailto:aritra.sanyal.official@gmail.com" target="blank"><img align="center" src="https://img.icons8.com/color/48/gmail-new.png" alt="gmail" height="30" width="40" /></a>
-</p>
----
-<h3 align="left">Languages & Tools:</h3>
-<p align="left">
-<a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/></a>
-<a href="https://dart.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="dart" width="40" height="40"/></a>
-<a href="https://firebase.google.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" alt="firebase" width="40" height="40"/></a>
-<a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="android" width="40" height="40"/></a>
-<a href="https://developer.apple.com/swift" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-<a href="https://kotlinlang.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/></a>
-<a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
-<a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/></a>
-<a href="https://developer.android.com/studio" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40"/></a>
-<a href="https://www.postman.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="postman" width="40" height="40"/></a>
-<a href="https://pytorch.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/></a>
-<a href="https://huggingface.co" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="huggingface" width="40" height="40"/></a>
-<a href="https://www.mongodb.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/></a>
-<a href="https://www.sqlite.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/></a>
-<a href="https://www.figma.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/></a>
-<a href="https://code.visualstudio.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
-<a href="https://neovim.io" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" alt="neovim" width="40" height="40"/></a>
-</p>
----
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AritraSanyal&" alt="AritraSanyal" /></p>
+
+### `05` / Connect
+
+[Portfolio](https://aritrasanyalportfolio.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/aritra-sanyal-08263b214/) &nbsp;·&nbsp; [Email](mailto:aritra.sanyal.official@gmail.com) &nbsp;·&nbsp; [Dotfiles](https://github.com/AritraSanyal/dotfiles)
