@@ -21,6 +21,12 @@ TOML        43 mins               █▓░░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+
+<p align="left">
+  <img src="https://wakatime.com/share/@AritraSanyal/f22aaa4e-d24d-4e26-80ab-67fdd9798dbe.svg" alt="WakaTime chart 1" />
+  <img src="https://wakatime.com/share/@AritraSanyal/9300e41b-2d6f-41ae-b000-a7b90609297e.svg" alt="WakaTime chart 2" />
+</p>
+
 ---
 <h3 align="left">Connect with me:</h3>
 <p align="left">
