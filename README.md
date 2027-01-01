@@ -13,11 +13,11 @@ Hi, I'm Aritra Sanyal, a B.Tech final year student passionate about mobile devel
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown    6 hrs 14 mins         █████████▓░░░░░░░░░░░░░░░   38.23 %
-Rust        5 hrs 6 mins          ███████▓░░░░░░░░░░░░░░░░░   31.32 %
-Other       3 hrs 20 mins         █████░░░░░░░░░░░░░░░░░░░░   20.51 %
-Lua         1 hr 22 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 %
-gitignore   6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.69 %
+Markdown    4 hrs 57 mins         ████████▒░░░░░░░░░░░░░░░░   33.67 %
+Rust        4 hrs 54 mins         ████████▒░░░░░░░░░░░░░░░░   33.23 %
+Other       3 hrs 18 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.47 %
+Lua         1 hr 22 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.30 %
+D2          4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 %
 ```
 
 <!--END_SECTION:waka-->
